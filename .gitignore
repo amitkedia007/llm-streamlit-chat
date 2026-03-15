@@ -1,0 +1,7 @@
+./_pycache
+/logs
+./services/__pycache__
+./monitor/__pycache__
+.env
+*.log
+.dockerignore

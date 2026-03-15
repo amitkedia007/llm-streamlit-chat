@@ -1,0 +1,7 @@
+streamlit
+requests
+python-dotenv
+prometheus_client
+nvidia-ml-py3
+psutil
+sqlalchemy
